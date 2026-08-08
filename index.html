@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Ricardo Almeida | Advocacia</title>
+<meta name="description" content="Portfólio profissional do advogado Dr. Ricardo Almeida.">
+<style>
+:root{--navy:#0b1728;--navy2:#101f35;--gold:#c9a45c;--light:#f5f3ef;--text:#17202b;--muted:#667085;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:fixed;top:0;width:100%;z-index:10;background:rgba(11,23,40,.96);backdrop-filter:blur(10px);color:#fff}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Georgia,serif;font-size:1.35rem;letter-spacing:.5px}.logo span{color:var(--gold)}
+nav ul{display:flex;list-style:none;gap:28px}nav a{font-size:.92rem;color:#e8edf4;transition:.25s}nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:0;color:white;font-size:28px}
+.hero{min-height:100vh;padding-top:76px;background:linear-gradient(90deg,rgba(7,17,30,.96) 0%,rgba(7,17,30,.78) 48%,rgba(7,17,30,.28) 100%),url('https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:#fff}
+.hero-content{max-width:690px;padding:80px 0}.eyebrow{color:var(--gold);font-weight:bold;text-transform:uppercase;letter-spacing:3px;font-size:.78rem}
+h1{font:600 clamp(2.8rem,6vw,5.4rem)/1.05 Georgia,serif;margin:18px 0}.hero p{font-size:1.12rem;color:#dbe2eb;max-width:590px;margin-bottom:32px}
+.btn{display:inline-block;padding:14px 24px;border:1px solid var(--gold);background:var(--gold);color:var(--navy);font-weight:bold;border-radius:3px;transition:.25s}.btn:hover{transform:translateY(-2px);background:#e0bd78}.btn-outline{background:transparent;color:#fff;margin-left:10px}
+section{padding:95px 0}.section-title{font:600 clamp(2rem,4vw,3rem) Georgia,serif;color:var(--navy);margin-bottom:14px}.section-sub{color:var(--muted);max-width:650px;margin-bottom:42px}
+.about{background:var(--light)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about img{width:100%;height:520px;object-fit:cover}.about-text p{margin:18px 0;color:#56606c}
+.stats{display:flex;gap:35px;margin-top:28px}.stat strong{display:block;color:var(--navy);font:700 2rem Georgia,serif}.stat span{font-size:.85rem;color:var(--muted)}
+.areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{padding:32px;background:#fff;border:1px solid #e7e9ec;transition:.3s}.card:hover{transform:translateY(-6px);box-shadow:0 18px 45px rgba(16,31,53,.1)}.icon{color:var(--gold);font-size:28px;margin-bottom:15px}.card h3{font:600 1.3rem Georgia,serif;color:var(--navy);margin-bottom:10px}.card p{color:var(--muted);font-size:.94rem}
+.why{background:var(--navy);color:#fff}.why .section-title{color:#fff}.why .section-sub{color:#bdc7d4}.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.why-item{border-top:1px solid rgba(255,255,255,.2);padding-top:24px}.why-item h3{margin-bottom:10px;color:var(--gold)}
+.testimonials{background:var(--light)}.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.quote{background:#fff;padding:30px;border-left:3px solid var(--gold)}.quote p{font-family:Georgia,serif;font-size:1.05rem;margin-bottom:18px}.quote small{color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.contact-info p{color:var(--muted);margin:12px 0}.contact-list{margin-top:28px}.contact-list div{margin:18px 0}.contact-list strong{display:block;color:var(--navy)}form{display:grid;gap:15px}input,textarea{width:100%;padding:15px;border:1px solid #d9dde3;font:inherit}textarea{min-height:150px;resize:vertical}button{cursor:pointer}
+footer{background:#07111e;color:#aeb8c5;padding:30px 0;text-align:center;font-size:.9rem}footer span{color:var(--gold)}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){nav ul{display:none;position:absolute;top:76px;left:0;width:100%;background:var(--navy);padding:20px;flex-direction:column;gap:18px}.menu{display:block}nav.open ul{display:flex}.about-grid,.contact-grid{grid-template-columns:1fr}.areas-grid,.why-grid,.quote-grid{grid-template-columns:1fr}.about img{height:380px}.stats{flex-wrap:wrap}.btn-outline{margin-left:0;margin-top:10px}.hero-content{padding:50px 0}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><a class="logo" href="#">DR. <span>RICARDO ALMEIDA</span></a><nav id="nav"><button class="menu" id="menu">☰</button><ul><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#areas">Atuação</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#contato">Contato</a></li></ul></nav></div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="container hero-content reveal"><div class="eyebrow">Advocacia estratégica</div><h1>Defesa, estratégia e compromisso com seus direitos.</h1><p>Atendimento jurídico personalizado para pessoas e empresas, com atuação técnica, transparente e focada em resultados.</p><a class="btn" href="#contato">Agendar consulta</a><a class="btn btn-outline" href="#areas">Conheça a atuação</a></div></section>
+
+<section class="about" id="sobre"><div class="container about-grid"><img class="reveal" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=80" alt="Profissionais em reunião jurídica"><div class="about-text reveal"><div class="eyebrow">Sobre o escritório</div><h2 class="section-title">Experiência que transforma desafios em estratégias.</h2><p>O escritório atua com uma abordagem próxima e personalizada, buscando compreender cada caso antes de definir a melhor estratégia jurídica.</p><p>Nosso compromisso é oferecer clareza, segurança e excelência técnica em todas as etapas do atendimento.</p><div class="stats"><div class="stat"><strong>12+</strong><span>anos de experiência</span></div><div class="stat"><strong>500+</strong><span>casos atendidos</span></div><div class="stat"><strong>98%</strong><span>clientes satisfeitos</span></div></div></div></div></section>
+
+<section id="areas"><div class="container"><div class="eyebrow">Especialidades</div><h2 class="section-title">Áreas de atuação</h2><p class="section-sub">Soluções jurídicas pensadas para diferentes necessidades, com atendimento individualizado.</p><div class="areas-grid">
+<div class="card reveal"><div class="icon">⚖</div><h3>Direito Civil</h3><p>Contratos, indenizações, responsabilidade civil, cobranças e demais questões entre particulares.</p></div>
+<div class="card reveal"><div class="icon">▣</div><h3>Direito Empresarial</h3><p>Assessoria para empresas, contratos comerciais, negociações e prevenção de conflitos.</p></div>
+<div class="card reveal"><div class="icon">§</div><h3>Direito Trabalhista</h3><p>Orientação e representação em questões relacionadas às relações de trabalho.</p></div>
+<div class="card reveal"><div class="icon">⌂</div><h3>Direito Imobiliário</h3><p>Compra e venda, contratos, locações e resolução de conflitos imobiliários.</p></div>
+<div class="card reveal"><div class="icon">◇</div><h3>Família e Sucessões</h3><p>Divórcio, inventário, guarda, pensão e planejamento sucessório com atendimento humanizado.</p></div>
+<div class="card reveal"><div class="icon">✓</div><h3>Consultoria Jurídica</h3><p>Análise preventiva e orientação estratégica para decisões mais seguras.</p></div>
+</div></div></section>
+
+<section class="why" id="diferenciais"><div class="container"><div class="eyebrow">Nosso compromisso</div><h2 class="section-title">Por que escolher nosso escritório?</h2><p class="section-sub">Mais do que conhecimento jurídico, oferecemos proximidade, estratégia e transparência.</p><div class="why-grid"><div class="why-item reveal"><h3>Atendimento personalizado</h3><p>Cada cliente recebe uma estratégia construída de acordo com sua realidade e objetivos.</p></div><div class="why-item reveal"><h3>Transparência</h3><p>Explicamos cada etapa do processo de forma clara, sem juridiquês desnecessário.</p></div><div class="why-item reveal"><h3>Excelência técnica</h3><p>Atuação fundamentada em análise cuidadosa e atualização constante.</p></div></div></div></section>
+
+<section class="testimonials"><div class="container"><div class="eyebrow">Depoimentos</div><h2 class="section-title">A confiança de nossos clientes</h2><div class="quote-grid"><div class="quote reveal"><p>“Fui muito bem orientada desde o primeiro atendimento. Profissionalismo e clareza em todos os momentos.”</p><small>— Mariana S.</small></div><div class="quote reveal"><p>“A equipe conduziu nosso caso com muita segurança e atenção aos detalhes.”</p><small>— Carlos M.</small></div><div class="quote reveal"><p>“Excelente atendimento. Sempre tive retorno rápido e explicações muito claras.”</p><small>— Fernanda R.</small></div></div></div></section>
+
+<section id="contato"><div class="container contact-grid"><div class="contact-info reveal"><div class="eyebrow">Fale conosco</div><h2 class="section-title">Vamos conversar sobre seu caso?</h2><p>Entre em contato para solicitar uma avaliação inicial e entender quais caminhos jurídicos podem ser adotados.</p><div class="contact-list"><div><strong>Telefone</strong><span>+55 (11) 99999-9999</span></div><div><strong>E-mail</strong><span>contato@ricardoalmeida.adv.br</span></div><div><strong>Atendimento</strong><span>Segunda a sexta, 9h às 18h</span></div></div><a class="btn" href="https://wa.me/5511999999999" target="_blank">Falar pelo WhatsApp</a></div>
+<form class="reveal" id="form"><input required type="text" placeholder="Seu nome"><input required type="email" placeholder="Seu e-mail"><input type="tel" placeholder="Telefone"><textarea required placeholder="Conte brevemente como podemos ajudar"></textarea><button class="btn" type="submit">Enviar mensagem</button><p id="status" style="color:#667085;font-size:.9rem"></p></form></div></section>
+</main>
+
+<footer><div class="container">© <span id="year"></span> Dr. Ricardo Almeida Advocacia. Todos os direitos reservados.</div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('status').textContent='Mensagem pronta para envio. Configure seu e-mail/WhatsApp no código para receber os contatos.';e.target.reset()});
+</script>
+</body>
+</html>
